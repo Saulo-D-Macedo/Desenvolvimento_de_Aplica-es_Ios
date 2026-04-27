@@ -1,0 +1,16 @@
+{
+    "name": "Swift 6.2 Dev Container",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "workspaceFolder": "/workspace",
+    "mounts": ["source=${localWorkspaceFolder},target=/workspace,type=bind"],
+    "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash"
+    },
+    "extensions": [
+        "sswg.swift-lang", 
+        "vadimcn.vscode-lldb"
+    ],
+"postCreateCommand": "swift build"
+}
